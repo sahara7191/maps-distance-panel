@@ -49,15 +49,12 @@ To search another category, collapse the panel (**–**), run the new search, sc
 
 ## How it works
 
-| Step | Method |
-|---|---|
-| Origin | Read from the Maps URL (`!3d<lat>!4d<lon>` for a pinned place, otherwise the `@<lat>,<lon>` map center), or entered manually |
-| Result coordinates | Parsed from each result's `/maps/place/` link |
-| Distance | Haversine (great-circle) formula, in miles |
-| Name | The result link's `aria-label` |
-| Address and phone | Heuristic parsing of the result card text (street-suffix and phone-number patterns) |
+- **Your starting point** comes from the coordinates Google puts in the page address when you search a place (or you can paste coordinates yourself).
+- **Each result's location** is read from the coordinates inside its link.
+- **Distance** is calculated as a straight line ("as the crow flies") from your starting point.
+- **Name, address and phone** are read from the text Google shows on each result card.
 
-Everything is computed locally in the page. The script does not call any external service.
+Everything happens inside your browser. The snippet doesn't connect to any outside service or send data anywhere.
 
 ---
 
