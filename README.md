@@ -81,18 +81,6 @@ This tool only reads information that Google Maps already displays in your own b
 
 ---
 
-## Roadmap ideas
-
-- [ ] Bookmarklet version (one-click launch)
-- [ ] Download CSV as a file (in addition to copying)
-- [ ] GeoJSON / KML output for mapping tools (QGIS, Google Earth)
-- [ ] Configurable units (mi/km)
-- [ ] Category tagging (for example urgent care vs. imaging) in the CSV
-
-Contributions and issue reports are welcome. If a Google Maps UI change breaks parsing, please open an issue with a description (and a screenshot) of the result card.
-
----
-
 ## Disclaimer
 
 This project is not affiliated with, endorsed by, or sponsored by Google. "Google Maps" is a trademark of Google LLC. The software is provided "as is", without warranty of any kind.
