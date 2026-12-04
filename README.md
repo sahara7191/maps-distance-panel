@@ -24,9 +24,9 @@ Built for OSINT and field-research workflows where you need to answer questions 
 
 ## Use cases
 
-- **OSINT and geolocation research:** inventory facilities (medical, government, commercial) around a point of interest.
+- **OSINT and geolocation research:** inventory businesses and facilities around a point of interest.
 - **Due diligence and site assessment:** map services near a property or address.
-- **Canvassing and field reports:** build distance-ranked provider lists, for example urgent care or diagnostic imaging within 30 miles of an address.
+- **Proximity analysis:** build a distance-ranked list of a business type within a set radius, for example pharmacies within 5 miles of an address.
 - **Verification:** quickly cross-check which businesses Google lists near a given location.
 
 ---
@@ -39,7 +39,7 @@ Built for OSINT and field-research workflows where you need to answer questions 
 4. Paste the contents of [`maps-distance-panel.js`](maps-distance-panel.js) and press **Enter**.
    - The first time you paste code, Chrome may ask you to type `allow pasting`. This is a standard browser safeguard.
 5. In the panel, click **Set origin ⟵ map** and leave the prompt blank to use the pinned address (or paste `lat, lon`).
-6. Search for a category in Maps (for example `urgent care`) and **scroll the results list** to load more places.
+6. Search for a category in Maps (for example `pharmacy` or `coffee shop`) and **scroll the results list** to load more places.
 7. Click **Rescan**. The panel lists the results within your radius, sorted by distance.
 8. Click **Copy CSV** and paste into your spreadsheet.
 
